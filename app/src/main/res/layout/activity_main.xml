@@ -9,89 +9,131 @@
         android:orientation="vertical"
         android:padding="16dp">
 
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Diário de Viagens"
+            android:textSize="20sp"
+            android:textStyle="bold"
+            android:gravity="center"
+            android:paddingBottom="12dp"/>
+
         <!-- Título -->
         <EditText
             android:id="@+id/etTitulo"
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
-            android:hint="Título da viagem" />
+            android:hint="Título da viagem"
+            android:inputType="text"
+            android:layout_marginBottom="8dp"/>
 
         <!-- Descrição -->
         <EditText
             android:id="@+id/etDescricao"
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
-            android:hint="Descrição" />
+            android:hint="Descrição"
+            android:inputType="textMultiLine"
+            android:minLines="2"
+            android:layout_marginBottom="8dp"/>
 
         <!-- Data -->
         <EditText
             android:id="@+id/etData"
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
-            android:hint="Data (dd/mm/yyyy)" />
+            android:hint="Data (dd/mm/yyyy)"
+            android:inputType="date"
+            android:layout_marginBottom="8dp"/>
 
-        <!-- Categoria (EditText simples) -->
+        <!-- Categoria -->
         <EditText
             android:id="@+id/etCategoria"
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
-            android:hint="Categoria" />
+            android:hint="Categoria (lazer, turismo, trabalho...)"
+            android:inputType="text"
+            android:layout_marginBottom="8dp"/>
 
         <!-- Favorito -->
         <CheckBox
             android:id="@+id/cbFavorito"
             android:layout_width="wrap_content"
             android:layout_height="wrap_content"
-            android:text="Favorito" />
+            android:text="⭐ Marcar como favorita"
+            android:layout_marginBottom="12dp"/>
 
-        <!-- Latitude -->
-        <TextView
-            android:id="@+id/tvLatitude"
+        <!-- Card de localização e clima -->
+        <LinearLayout
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
-            android:text="Latitude: -" />
+            android:orientation="vertical"
+            android:background="@android:color/transparent"
+            android:padding="12dp"
+            android:layout_marginBottom="12dp">
 
-        <!-- Longitude -->
-        <TextView
-            android:id="@+id/tvLongitude"
-            android:layout_width="match_parent"
-            android:layout_height="wrap_content"
-            android:text="Longitude: -" />
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="📍 Localização e Clima"
+                android:textStyle="bold"
+                android:paddingBottom="6dp"/>
 
-        <!-- Temperatura -->
-        <TextView
-            android:id="@+id/tvTemperatura"
-            android:layout_width="match_parent"
-            android:layout_height="wrap_content"
-            android:text="Temperatura: -" />
+            <TextView
+                android:id="@+id/tvLatitude"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Latitude: -"/>
 
-        <!-- Clima -->
-        <TextView
-            android:id="@+id/tvClima"
-            android:layout_width="match_parent"
-            android:layout_height="wrap_content"
-            android:text="Clima: -" />
+            <TextView
+                android:id="@+id/tvLongitude"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Longitude: -"/>
 
-        <!-- Botão pegar localização -->
+            <TextView
+                android:id="@+id/tvTemperatura"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Temperatura: -"/>
+
+            <TextView
+                android:id="@+id/tvClima"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Clima: -"/>
+        </LinearLayout>
+
+        <!-- Botão obter localização (e busca clima automaticamente) -->
         <Button
             android:id="@+id/btnLocalizacao"
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
-            android:text="Obter Localização" />
+            android:text="📡 Obter Localização e Clima"
+            android:layout_marginBottom="4dp"/>
 
         <!-- Botão abrir no Maps -->
         <Button
             android:id="@+id/btnMapa"
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
-            android:text="Abrir no Maps" />
+            android:text="🗺 Abrir no Maps"
+            android:layout_marginBottom="4dp"/>
 
         <!-- Botão salvar -->
         <Button
             android:id="@+id/btnSalvar"
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
-            android:text="Salvar Viagem" />
+            android:text="💾 Salvar Viagem"
+            android:layout_marginBottom="4dp"/>
+
+        <!-- Botão ver lista -->
+        <Button
+            android:id="@+id/btnVerLista"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="📋 Ver Viagens Cadastradas"/>
 
     </LinearLayout>
 </ScrollView>
